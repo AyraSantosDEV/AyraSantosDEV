@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Olá, eu sou Ayrá Santos
 
-<!--
-**AyraSantosDEV/AyraSantosDEV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 18 anos | 3° ano do Ensino Médio  
+🐧 Entusiasta em Linux  
+🤖 Interessado em Inteligência Artificial  
+🔐 Cybersegurança com foco em Red Team  
 
-Here are some ideas to get you started:
+## 🚀 Interesses
+- Segurança ofensiva e testes de intrusão
+- Automação e scripts para Linux
+- Integração com APIs
+- Estudo de vulnerabilidades e exploração controlada
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Objetivo
+Evoluir na área de segurança da informação, com foco em Red Team e pesquisa ofensiva ética.
